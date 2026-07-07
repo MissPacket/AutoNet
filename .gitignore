@@ -1,0 +1,16 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Frontend
+frontend/node_modules/
+
+# Build output (rebuild with `npm run build` in frontend/)
+static/dist/
+
+# Failed deployment artifacts
+failed_configs/

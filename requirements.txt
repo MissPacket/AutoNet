@@ -1,0 +1,8 @@
+anthropic
+python-dotenv
+flask
+pydantic>=2.0
+pybatfish
+napalm
+netmiko
+pyyaml
